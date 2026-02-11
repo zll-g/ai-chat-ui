@@ -1,0 +1,42 @@
+{
+  "name": "ai-chat-ui",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc -b && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@microsoft/fetch-event-source": "^2.0.1",
+    "@terrastruct/d2": "^0.1.33",
+    "@unocss/reset": "^66.6.0",
+    "@vueuse/core": "^14.2.0",
+    "echarts": "^6.0.0",
+    "katex": "^0.16.28",
+    "lodash": "^4.17.23",
+    "lucide-vue-next": "^0.563.0",
+    "markstream-vue": "^0.0.7-beta.4",
+    "mermaid": "^11.12.2",
+    "pinia": "^3.0.4",
+    "shiki": "^3.22.0",
+    "stream-markdown": "^0.0.14",
+    "stream-monaco": "^0.0.18",
+    "unocss": "^66.6.0",
+    "vue": "^3.5.24",
+    "vue-router": "^5.0.2"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "@vitejs/plugin-vue": "^6.0.1",
+    "@vue/tsconfig": "^0.8.1",
+    "autoprefixer": "^10.4.24",
+    "postcss": "^8.5.6",
+    "sass": "^1.97.3",
+    "tailwindcss": "^4.1.18",
+    "typescript": "~5.9.3",
+    "vite": "^7.2.4",
+    "vue-tsc": "^3.1.4"
+  }
+}
