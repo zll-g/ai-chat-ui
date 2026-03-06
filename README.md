@@ -51,7 +51,7 @@
 ```Bash
 
 # 克隆仓库
-git clone https://github.com/zll-it/ai-chat-ui.git
+git clone https://github.com/zll-g/ai-chat-ui.git
 
 # 进入项目目录
 cd ai-chat-ui
